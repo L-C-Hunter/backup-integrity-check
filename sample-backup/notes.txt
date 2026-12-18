@@ -1,0 +1,1 @@
+This is a synthetic file for the backup verification example.
